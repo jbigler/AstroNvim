@@ -56,5 +56,10 @@ return {
     commands = {
       DiffviewParent = { diffview_parent, desc = "Diffview current branch against its parent branch" },
     },
+    mappings = {
+      n = {
+        ["<Leader>gD"] = { "<Cmd>DiffviewParent<CR>", desc = "Diffview against parent branch" },
+      },
+    },
   },
 }
